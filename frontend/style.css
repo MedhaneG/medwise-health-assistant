@@ -12,3 +12,5 @@ header h1 { color:#16a34a; }
 #chat-form input { flex:1; padding:0.75rem; border:none; outline:none; }
 #chat-form button { padding:0.75rem 1.5rem; background:#16a34a; color:white; border:none; cursor:pointer; }
 .disclaimer { text-align:center; margin-top:1rem; font-size:0.75rem; color:#6b7280; }
+
+.typing{opacity:0.6;font-style:italic;}
