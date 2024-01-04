@@ -37,3 +37,4 @@ def _fallback_response(message: str) -> str:
     if "sleep" in msg: return "Good sleep hygiene includes: consistent bedtime, avoiding screens before bed, keeping your room cool and dark, and limiting caffeine after noon. Adults need 7-9 hours per night."
     if "stress" in msg or "anxiety" in msg: return "Stress management techniques include deep breathing, regular exercise, mindfulness meditation, and maintaining social connections. If anxiety is affecting your daily life, consider speaking with a mental health professional."
     return "I can help with general wellness questions about sleep, nutrition, exercise, stress management, and healthy habits. What would you like to know about? Remember, always consult a healthcare professional for specific medical concerns."
+
