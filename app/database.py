@@ -17,3 +17,4 @@ def get_conversations(conversation_id: str):
     rows = db.execute("SELECT role, content, created_at FROM messages WHERE conversation_id = ? ORDER BY created_at", (conversation_id,)).fetchall()
     db.close()
     return [{"role": r[0], "content": r[1], "timestamp": r[2]} for r in rows]
+
