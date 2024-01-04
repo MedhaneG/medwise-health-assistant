@@ -24,3 +24,4 @@ form.addEventListener("submit", async (e) => {
     addMessage(data.response, "bot");
   } catch { addMessage("Sorry, something went wrong. Please try again.", "bot"); }
 });
+
