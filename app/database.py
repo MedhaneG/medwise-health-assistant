@@ -18,3 +18,5 @@ def get_conversations(conversation_id: str):
     db.close()
     return [{"role": r[0], "content": r[1], "timestamp": r[2]} for r in rows]
 
+
+# Connection pool
