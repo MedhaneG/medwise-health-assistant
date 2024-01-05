@@ -20,3 +20,4 @@ async def chat(msg: ChatMessage):
         return ChatResponse(response=response, conversation_id=conv_id)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
