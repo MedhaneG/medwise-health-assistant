@@ -45,3 +45,4 @@ async def wellness_tips():
         "Connect with friends or family regularly",
         "Take breaks and practice mindfulness",
     ]}
+
