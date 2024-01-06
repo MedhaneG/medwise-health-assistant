@@ -12,3 +12,5 @@ app.include_router(history.router, prefix="/api/history", tags=["history"])
 @app.get("/health")
 async def health(): return {"status": "ok", "service": "medwise"}
 
+
+# CORS fix
