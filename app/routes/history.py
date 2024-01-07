@@ -12,3 +12,4 @@ async def get_history(conversation_id: str):
 @router.delete("/{conversation_id}")
 async def delete_history(conversation_id: str):
     return {"deleted": True}
+
