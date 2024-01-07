@@ -24,3 +24,4 @@ async def test_wellness_tips():
         res = await client.get("/api/tools/wellness-tips")
         assert res.status_code == 200
         assert len(res.json()["tips"]) > 0
+
