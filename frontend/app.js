@@ -27,3 +27,5 @@ form.addEventListener("submit", async (e) => {
 
 
 // Loading state
+
+// Autofocus
