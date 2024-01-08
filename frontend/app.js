@@ -25,3 +25,5 @@ form.addEventListener("submit", async (e) => {
   } catch { addMessage("Sorry, something went wrong. Please try again.", "bot"); }
 });
 
+
+// Loading state
