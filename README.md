@@ -24,3 +24,9 @@ This is an educational tool and NOT a substitute for professional medical advice
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
+
+## API Endpoints
+- POST /api/chat/ - Send message
+- POST /api/tools/bmi - Calculate BMI
+- POST /api/tools/water-intake - Water recommendation
+- GET /api/tools/wellness-tips - Get tips
