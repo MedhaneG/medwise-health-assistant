@@ -30,3 +30,4 @@ uvicorn app.main:app --reload
 - POST /api/tools/bmi - Calculate BMI
 - POST /api/tools/water-intake - Water recommendation
 - GET /api/tools/wellness-tips - Get tips
+
